@@ -1,0 +1,14 @@
+THE O — GitHub Pages package
+
+This archive is structured for a GitHub Pages project site whose repository root is published.
+
+IMPORTANT: Extract this archive and upload the CONTENTS of this folder directly to the ROOT of the GitHub repository (the same level as index.html). Do not upload an enclosing The_-O-main folder.
+
+Expected structure:
+index.html
+assets/css/style.css
+assets/css/ui-kit.css
+assets/js/...
+assets/images/...
+
+The HTML files use relative paths such as assets/css/style.css. Keeping index.html and the assets folder at the same repository level is required for those paths to resolve.
